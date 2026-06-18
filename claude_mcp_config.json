@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "veracode": {
+      "command": "uv",
+      "args": ["run", "--project", "D:/Projects/LAB-IA/veracode-mcp", "veracode-mcp"],
+      "env": {
+        "VERACODE_API_ID": "${VERACODE_API_ID}",
+        "VERACODE_API_SECRET": "${VERACODE_API_SECRET}"
+      }
+    }
+  }
+}
